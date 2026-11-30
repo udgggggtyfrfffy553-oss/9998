@@ -13,8 +13,8 @@ from auto_solver import AutoSolver, check_network_diagnostics
 # ==============================================================================
 # إعدادات البوت الأساسية (ضع الـ Telegram ID الخاص بك مكان 123456789)
 # ==============================================================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9165532918:AAFrYkLVvKVU1EYz_6oq8OL45F_7ZjCVZug")
-OWNER_ID = int(os.getenv("OWNER_ID", "123456789"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8900488455:AAHT1JBfQ9JsWrJlfmPMOj2xF-a8OCGvqyU")
+OWNER_ID = int(os.getenv("OWNER_ID", "8980518728"))
 DEV_URL = os.getenv("DEV_URL", "https://t.me/YourUsername")
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
